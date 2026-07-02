@@ -1,0 +1,32 @@
+# Agricultural Data Analysis
+
+This repository contains Python tools and examples for agricultural data analysis, visualization, and digital agriculture research.
+
+## Objectives
+
+- Analyze agricultural datasets using Python.
+- Perform exploratory data analysis (EDA).
+- Create data visualizations.
+- Apply basic statistical analyses.
+- Develop reproducible workflows for crop science research.
+
+## Tools
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+
+## Future Projects
+
+- Data summary and descriptive statistics
+- Crop yield prediction
+- Data visualization
+- Correlation analysis
+- Digital agriculture applications
+
+## Author
+
+Dana Camila Moreno Burgos  
+Agronomic Engineer | Python | Data Analysis | Digital Agriculture
